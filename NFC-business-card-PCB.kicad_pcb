@@ -1705,6 +1705,630 @@
 		(layer "Edge.Cuts")
 		(uuid "38a77714-2ab1-4f0a-bb96-6ddf5c8802e0")
 	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 145.5 36 0)
+		(layer "F.SilkS")
+		(uuid "fc23da9b-bef6-4c3a-823d-12b6004ddcfd")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 146.5 35 0)
+		(layer "F.SilkS")
+		(uuid "d7003562-6ed6-44f9-a0f2-c58d9db0ca33")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 147 36.5 0)
+		(layer "F.SilkS")
+		(uuid "a1830a46-bb19-45ae-941e-b5e7ca361415")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 147.5 32.5 0)
+		(layer "F.SilkS")
+		(uuid "ae54f477-5141-497f-9d83-582bb147cbd8")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 147.5 34 0)
+		(layer "F.SilkS")
+		(uuid "b0f5918a-e520-49a9-af11-5c275cb61b6d")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 148 31 0)
+		(layer "F.SilkS")
+		(uuid "08fcf579-9dc2-4383-a2b2-042b06db6804")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 148 35.5 0)
+		(layer "F.SilkS")
+		(uuid "cdfb29cf-68fc-4418-bab3-898dc7d0099c")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 149 29.5 0)
+		(layer "F.SilkS")
+		(uuid "88376b87-a27f-4096-819d-bde3e4c82d1d")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 149 33 0)
+		(layer "F.SilkS")
+		(uuid "29293c75-7213-438a-b8b2-19510d11e71e")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 149 36.5 0)
+		(layer "F.SilkS")
+		(uuid "09d65dc0-6e67-4bc0-8e3a-62acdcf44fbb")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 149.5 28 0)
+		(layer "F.SilkS")
+		(uuid "c4780157-a1c1-4023-a9c9-7637064ead26")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 149.5 31.5 0)
+		(layer "F.SilkS")
+		(uuid "e06aae90-01e0-4a7a-9ff4-8c0484e3e4b2")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 149.5 35 0)
+		(layer "F.SilkS")
+		(uuid "6b2b082d-f4cb-4e34-bb01-1f25073a468d")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 150.5 29.5 0)
+		(layer "F.SilkS")
+		(uuid "75dac78d-8b66-44fc-a351-3b4fd9663117")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 150.5 33.5 0)
+		(layer "F.SilkS")
+		(uuid "904d7773-1371-4bb9-950c-6fc8791dff20")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 150.5 36.5 0)
+		(layer "F.SilkS")
+		(uuid "a9fdb024-b1e6-4a62-8fbc-748868894e7e")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 151 31 0)
+		(layer "F.SilkS")
+		(uuid "d897ec69-ebf2-4564-b255-0440e7d97c50")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "jgs"
+		(at 151.5 31.5 0)
+		(layer "F.SilkS")
+		(uuid "e170be42-93b5-448f-afcc-2f6d1c59d75b")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 151.5 35.5 0)
+		(layer "F.SilkS")
+		(uuid "8aa5aabf-98f5-4779-b630-3433d0fbc2ae")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 151.5 37.5 0)
+		(layer "F.SilkS")
+		(uuid "12a41097-7807-46e6-b144-af4e890b528d")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 152 32.5 0)
+		(layer "F.SilkS")
+		(uuid "9172977f-a33c-4d31-a82b-95662274ff9c")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 152.5 34 0)
+		(layer "F.SilkS")
+		(uuid "f9272881-e2c0-4134-9afa-e50ebac38dcc")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 152.5 36.5 0)
+		(layer "F.SilkS")
+		(uuid "35962a9a-f0d4-4e1b-9b0f-20de0ec020d7")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 153.5 35.5 0)
+		(layer "F.SilkS")
+		(uuid "df7d0bb0-41fb-48bd-a1ca-e58041a0f1fd")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__ /\\ __\n\\_`\\/`_/\n<_>()<_>\n/_,/\\,_\\\n   \\/"
+		(at 154 37 0)
+		(layer "F.SilkS")
+		(uuid "f4cd3be4-c4db-4f75-8bbb-ef35d3e0df87")
+		(effects
+			(font
+				(size 0.15 0.15)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "       _____________,--,\n      | | | | | | |/ .-.\\   HANG IN THERE\n      |_|_|_|_|_|_/ /   `.      SANTA\n       |_|__|__|_; |      \\\n       |___|__|_/| |     .'`}\n       |_|__|__/ | |   .'.'`\\\n       |__|__|/  ; ;  / /    \\.-{dblquote}-.\n       ||__|_;   \\ \\  ||    /`___. \\\n       |_|___/\\  /;.`,\\\\   {_'___.;{}\n       |__|_/ `;`__|`-.;|  |C` e e`\\\n       |___`L  \\__|__|__|  | `'-o-' }\n       ||___|\\__)___|__||__|\\   ^  /`\\\n       |__|__|__|__|__|_{___}'.__.`\\_.'}\n       ||___|__|__|__|__;\\_)-'`\\   {_.-;\n       |__|__|__|__|__|/` (`\\__/     '-'\n       |_|___|__|__/`      |\n-jgs---|__|___|__/`         \\-------------------\n-.__.-.|___|___;`            |.__.-.__.-.__.-.__\n  |     |     ||             |  |     |     |\n-' '---' '---' \\             /-' '---' '---' '--\n     |     |    '.        .' |     |     |     |\n'---' '---' '---' `-===-'`--' '---' '---' '---'\n  |     |     |     |     |     |     |     |\n-' '---' '---' '---' '---' '---' '---' '---' '--\n     |     |     |     |     |     |     |     |\n'---' '---' '---' '---' '---' '---' '---' '---'\n"
+		(at 129 125 0)
+		(layer "F.SilkS")
+		(uuid "7cecc2f0-e8da-4ad0-9a72-a7c02da64f43")
+		(effects
+			(font
+				(size 0.2 0.2)
+				(thickness 0.05)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "    |,\\/,| |[_' |[_]) |[_]) \\\\//\n    ||\\/|| |[_, ||'\\, ||'\\,  ||\n\n            ___ __ __ ____  __  __  ____  _  _    __    __\n           // ' |[_]| |[_]) || ((_' '||' |,\\/,|  //\\\\  ((_'\n           \\\\_, |[']| ||'\\, || ,_))  ||  ||\\/|| //``\\\\ ,_))\n                                                               \n\n                                         ,;7,\n                                       _ ||:|,\n                     _,---,_           )\\'  '|\n                   .'_.-.,_ '.         ',')  j\n                  /,'   ___}  \\        _/   /\n      .,         ,1  .''  =\\ _.''.   ,`';_ |\n    .'  \\        (.'T ~, (' ) ',.'  /     ';',\n    \\   .\\(\\O/)_. \\ (    _Z-'`>--, .'',      ;\n     \\  |   I  _|._>;--'`,-j-'    ;    ',  .'\n    __\\_|   _.'.-7 ) `'-' {dblquote}       (      ;'\n  .'.'_.'|.' .'   \\ ',_           .'\\   /\n  | |  |.'  /      \\   \\          l  \\ /\n  | _.-'   /        '. ('._   _ ,.'   \\i\n,--' ---' / k  _.-,.-|__L, '-' ' ()    ;\n '._     (   ';   (    _-}             |\n  / '     \\   ;    ',.__;         ()   /\n /         |   ;    ; ___._._____.: :-j\n|           \\,__',-' ____: :_____.: :-\\\n|               F :   .  ' '        ,  L\n',             J  |   ;             j  |\n  \\            |  |    L            |  J\n   ;         .-F  |    ;           J    L\n    \\___,---' J'--:    j,---,___   |_   |\n              |   |'--' L       '--| '-'|\n               '.,L     |----.__   j.__.'\n                | '----'   |,   '-'  }\n                j         / ('-----';\n               { {dblquote}---'--;'  }       |\n               |        |   '.----,.'\n               ',.__.__.'    |=, _/\n                |     /      |    '.\n                |'= -x       L___   '--,\n          snd   L   __\\          '-----'\n                 '.____)\n"
+		(at 144.5 53.5 0)
+		(layer "F.SilkS")
+		(uuid "2229332c-7a09-4970-8c96-c78d3fa12f44")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.05)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "      _   _\n     ((\\o/))\n.-----//^\\\\--\n|    /`| |`\\    |\n|      | |      |\n|      | |      |\n|      | |      |\n'------===--"
+		(at 189 112 0)
+		(layer "F.SilkS")
+		(uuid "18880479-0f83-4a03-a1a1-c87de6d82571")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.0625)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "--------------------------------------------+---+\n_/I\\_____________o______________o___/I\\     |  * /    /_/ *   __  '     .* |\nI{dblquote}{dblquote}{dblquote}_____________|______________|___{dblquote}{dblquote}{dblquote}I\\   |      *//      _|__|_   . *.  |\n [__][__][(******)__][__](******)[__][] \\|  |-\\ ---//---*----(oo)------|\n [][__][__(******)][__][_(******)_][__] |   |  \\\\ //      >-(    )-<       |\n [__][__][_|    |[__][__][|    |][__][] |   | \\\\)) .     _.(......)  *     |\n [][__][__]|   .|_][__][__]   .|__][__] |   |   ||                      *  |\n [__][__][/   <_)[__][__]/   <_)][__][] |   |   ||   *                     |\n [][__][ /..,/][__][__][/..,/_][__][__] |   |  / \\\\              *         |\n [__][__(__/][__][__][_(__/_][__][__][] |   |______________________________|\n [__][__]] |     ,  , .      [__][__][] |\n [][__][_] |   . i. '/ ,     [][__][__] |        /\\**/\\       season's\n [__][__]] |  O .\\ / /, O    [__][__][] |       ( o_o  )_)       greetings\n_[][__][_] |__|======='=|____[][__][__] |_______,(u  u  ,),__________________\n [__][__]]/  /|\\-------/|\\   [__][__][]/       {}{}{}{}{}{}{}{}\n"
+		(at 103 104 0)
+		(layer "F.SilkS")
+		(uuid "114f0c77-0d2a-4d48-a33a-5c2cd7ac1eff")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "          .     .  .      +     .      .          .\n     .       .      .     #       .           .\n        .      .         ###            .      .      .\n      .      .   {dblquote}#:. .:##{dblquote}##:. .:#{dblquote}  .      .\n          .      . {dblquote}####{dblquote}###{dblquote}####{dblquote}  .\n       .     {dblquote}#:.    .:#{dblquote}###{dblquote}#:.    .:#{dblquote}  .        .       .\n  .             {dblquote}#########{dblquote}#########{dblquote}        .        .\n        .    {dblquote}#:.  {dblquote}####{dblquote}###{dblquote}####{dblquote}  .:#{dblquote}   .       .\n     .     .  {dblquote}#######{dblquote}{dblquote}##{dblquote}##{dblquote}{dblquote}#######{dblquote}                  .\n                .{dblquote}##{dblquote}#####{dblquote}#####{dblquote}##{dblquote}           .      .\n    .   {dblquote}#:. ...  .:##{dblquote}###{dblquote}###{dblquote}##:.  ... .:#{dblquote}     .\n      .     {dblquote}#######{dblquote}##{dblquote}#####{dblquote}##{dblquote}#######{dblquote}      .     .\n    .    .     {dblquote}#####{dblquote}{dblquote}#######{dblquote}{dblquote}#####{dblquote}    .      .\n            .     {dblquote}      000      {dblquote}    .     .\n       .         .   .   000     .        .       .\n.. .. ..................O000O........................ ...... ..."
+		(at 132.5 70.5 0)
+		(layer "F.SilkS")
+		(uuid "1d5552ea-9112-46e6-b37a-cb9ccfefff0c")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "                _..._\n              .'\\\\ //`,\n             /\\\\.'``'.={dblquote},\n            / \\/     ;==|\n           /\\\\/    .'\\`,`\n          / \\/     `{dblquote}{dblquote}`\n         /\\\\/\n        /\\\\/\n       /\\ /\n      /\\\\/\n     /`\\/\n     \\\\/\n      `"
+		(at 140.5 156 0)
+		(layer "F.SilkS")
+		(uuid "7a4cb4ba-bb0c-4bb5-90ad-cf8b1259eaed")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "       .__.      .==========.\n     .(\\\\//).  .-[ for you! ]\n    .(\\\\()//)./  '=========='\n.----(\\)\\/(/)---\n|     ///\\\\\\     |\n|    ///||\\\\\\    |\n|   //`||||`\\\\   |\n|      ||||      |\n|      ||||      |\n|      ||||      |\n|      ||||      |\n|      ||||      |\n|      ||||      |\n'------====--"
+		(at 180 117 0)
+		(layer "F.SilkS")
+		(uuid "f80e9198-1ce6-49ea-98e9-71e65e531990")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "         * \n        /|\\                  \n       /*|O\\\n      /*/|\\*\\\n     /X/O|*\\X\\\n    /*/X/|\\X\\*\\\n   /O/*/X|*\\O\\X\\             \n  /*/O/X/|\\X\\O\\*\\\n /X/O/*/X|O\\X\\*\\O\\\n/O/X/*/O/|\\X\\*\\O\\X\\\n        |X|      \n        |X|    \n"
+		(at 146.5 169 0)
+		(layer "F.SilkS")
+		(uuid "48230be1-e6bd-473e-a756-d743973b546c")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "            .-~~\\\n           /     \\ _\n           ~x   .-~_)_\n             ~x{dblquote}.-~   ~-.\n         _   ( /         \\   _\n         ||   T  o  o     Y  ||\n       ==:l   l   <       !  I;==\n          \\\\   \\  .__/   /  //\n           \\\\ ,r{dblquote}-,___.-'r.//\n            }^ \\.( )   _.'//.\n           /    }~Xi--~  //  \\\n          Y    Y I\\ \\    {dblquote}    Y\n          |    | |o\\ \\        |\n          |    l_l  Y T       |  -Row\n          l      {dblquote}o l_j       !\n           \\                 /\n    ___,.---^.     o       .^---.._____\n{dblquote}~~~          {dblquote}           ~            ~~~{dblquote}\n"
+		(at 154.5 71 0)
+		(layer "F.SilkS")
+		(uuid "cbcd24d5-41be-4d9d-b27f-ea1db44eb4cb")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "__     _  __ \n| \\__ `\\O/  `--  {}    \\}    {/\n\\    \\_(~)/______/=____/=____/=*\n \\=======/    //\\\\  >\\/> || \\> \n----`---`---  `` `` ```` `` ``\n"
+		(at 180.5 89.5 0)
+		(layer "F.SilkS")
+		(uuid "2c14c15b-2414-4c4e-bba7-2707bcd8b4ff")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "       ____\n     {} _  \\\n        |__ \\\n       /_____\\\n       \\o o)\\)_______\n       (<  ) /#######\\\n     __{'~` }#########|\n    /  {   _}_/########|\n   /   {  / _|#/ )####|\n  /   \\_~/ /_ \\  |####|\n  \\______\\/  \\ | |####|\n   \\__________\\|/#####|\nsnd |__[X]_____/ \\###/ \n    /___________\\\n     |    |/    |\n     |___/ |___/\n    _|   /_|   /\n   (___,_(___,_)\n"
+		(at 181.5 110 0)
+		(layer "F.SilkS")
+		(uuid "debaca75-3435-4158-858e-8b42a00b1e12")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "        ____\n     .-{dblquote} +' {dblquote}-.    __,  ,___,\n    /.'.'A_'*`.\\  (--|__| _,,_ ,_\n   |:.*'/\\-\\. ':|   _|  |(_||_)|_)\\/\n   |:.'.||{dblquote}|.'*:|  (        |  | _/\n    \\:~^~^~^~^:/          __,  ,___,\n     /`-....-'\\          (--|__| _ |' _| _,   ,\njgs /          \\           _|  |(_)||(_|(_|\\//_)\n    `-.,____,.-'          (                 _/\n"
+		(at 182 96.5 0)
+		(layer "F.SilkS")
+		(uuid "a2162580-86aa-461f-ace3-2da0f5e364cd")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "      _   _\n     ((\\o/))\n.-----//^\\\\--\n|    /`| |`\\    |\n|      | |      |\n|      | |      |\n|      | |      |\n'------===--"
+		(at 193.5 94 0)
+		(layer "F.SilkS")
+		(uuid "10f0aa3a-bc60-4e4b-bca5-b81987231073")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "      .-{dblquote}```{dblquote}-.\n     /_\\ _ _ __\\\n    | /{` ` `  `}\n    {} {_,_,_,_,}\n       )/ a  a \\(\n      _(<o_()_o>)_          __\n     { | /_)(_\\ | }       _/  \\\n   /`{ \\        / }`\\   _| `  |\n  /   { '.____.' }   \\ {_`-._/\n /     {_,    ,_}     \\/ `-._}\n|        `{--}`    \\  /    /\n|    /    {  }     | `    /\n;    |    {  }     |\\    /\n \\    \\   {__}     | '..'\n  \\_.-'}==//\\\\====/\n  {_.-'\\==\\\\//====\\\n   |   ,)  ``     |\n    \\__|          |\n     |     __     |\n     | _   /\\   _ |\n     |     ||     |\n     \\ _ _ || _ _ /\n     {` ` `}{` ` `}\n     {_,_,_}{_,_,_}\n      |    ||    |\n      /-. _||_ .-\\\n jgs /    /  \\    \\\n    |___ /    \\ ___|\n    `{dblquote}{dblquote}{dblquote}`      `{dblquote}{dblquote}{dblquote}`\n"
+		(at 160 137.5 0)
+		(layer "F.SilkS")
+		(uuid "ec1ce013-d0ea-463d-8374-3bab6209dcb7")
+		(effects
+			(font
+				(size 0.45 0.45)
+				(thickness 0.1125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "   .-.                                                     \\ /\n  ( (                                  |                  - * -\n   '-`                               -+-                  / \\\n            \\            o            _|_          \\\n            ))          }^{          /___\\         ))\n          .-#-----.     /|\\     .---'-'---.    .-#-----.\n     ___ /_________\\   //|\\\\   /___________\\  /_________\\  \n    /___\\ |[] _ []|    //|\\\\    | A /^\\ A |    |[] _ []| _.O,_\n....|{dblquote}#{dblquote}|.|  |*|  |...///|\\\\\\...|   |{dblquote}|   |....|  |*|  |..(^).... ldb\n"
+		(at 139 149.5 0)
+		(layer "F.SilkS")
+		(uuid "3ecd10ed-5954-42ea-9d4f-013e567d6a20")
+		(effects
+			(font
+				(size 0.5 0.45)
+				(thickness 0.0375)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "    .--._.--.--.__.--.--.__.--.--.__.--.--._.--.\n  _(_      _Y_      _Y_      _Y_      _Y_      _)_\n [___]    [___]    [___]    [___]    [___]    [___]\n /:' \\    /:' \\    /:' \\    /:' \\    /:' \\    /:' \\\n|::   | |::   |  |::   |  |::   |  |::   |  |::   |\n\\::.  /  \\::.  /   \\::.  /  \\::.  /  \\::.  /  \\::.  /\n \\::./    \\::./     \\::./    \\::./    \\::./    \\::./\n  '='      '='      '='      '='      '='  jgs '='"
+		(at 139.5 121 0)
+		(layer "F.SilkS")
+		(uuid "fff97917-4911-4ea2-a1a7-0a0d88db5767")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.0625)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "    .--._.--.--.__.--.--.__.--.--.__.--.--._.--.\n  _(_      _Y_      _Y_      _Y_      _Y_      _)_\n [___]    [___]    [___]    [___]    [___]    [___]\n /:' \\    /:' \\    /:' \\    /:' \\    /:' \\    /:' \\\n|::   | |::   |  |::   |  |::   |  |::   |  |::   |\n\\::.  /  \\::.  /   \\::.  /  \\::.  /  \\::.  /  \\::.  /\n \\::./    \\::./     \\::./    \\::./    \\::./    \\::./\n  '='      '='      '='      '='      '='  jgs '='"
+		(at 88 103.5 25)
+		(layer "F.SilkS")
+		(uuid "960c39a7-d833-41ed-9fc3-81699483b21b")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.0625)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "                _..._\n              .'\\\\ //`,\n             /\\\\.'``'.={dblquote},\n            / \\/     ;==|\n           /\\\\/    .'\\`,`\n          / \\/     `{dblquote}{dblquote}`\n         /\\\\/\n        /\\\\/\n       /\\ /\n      /\\\\/\n     /`\\/\n     \\\\/\n      `"
+		(at 142.5 160 0)
+		(layer "F.SilkS")
+		(uuid "e4e0ee71-7ee1-41d5-8872-b23fb496ca9c")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "                _..._\n              .'\\\\ //`,\n             /\\\\.'``'.={dblquote},\n            / \\/     ;==|\n           /\\\\/    .'\\`,`\n          / \\/     `{dblquote}{dblquote}`\n         /\\\\/\n        /\\\\/\njgs    /\\ /\n      /\\\\/\n     /`\\/\n     \\\\/\n      `"
+		(at 149.5 160.5 0)
+		(layer "F.SilkS")
+		(uuid "d7ba60bf-073d-4c1e-b036-fdb94e8ea83d")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "   *        *        *        __o    *       *\n*      *       *        *    /_| _     *\n   K  *     K      *        O'_)/ \\  *    *\n  <')____  <')____    __*   V   \\  ) __  *\n   \\ ___ )--\\ ___ )--( (    (___|__)/ /*     *\n *  |   |    |   |  * \\ \\____| |___/ /  *\n    |*  |    |   | aos \\____________/       *\n"
+		(at 153.5 80 0)
+		(layer "F.SilkS")
+		(uuid "238d049a-fa31-4a77-94d5-fc72ea1545b4")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "   *    *  ()   *   *\n*        * /\\         *\n      *   /i\\\\    *  *\n    *     o/\\\\  *      *\n *       ///\\i\\    *\n     *   /*/o\\\\  *    *\n   *    /i//\\*\\      *\n        /o/*\\\\i\\   *\n  *    //i//o\\\\\\\\     *\n    * /*////\\\\\\\\i\\*\n *    //o//i\\\\*\\\\\\   *\n   * /i///*/\\\\\\\\\\o\\   *\n  *    *   ||     * jrei\n"
+		(at 191 109 0)
+		(layer "F.SilkS")
+		(uuid "7bd0a6f5-a359-4eaa-9feb-d0ff8b111371")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text ".      *    *           *.       *   .                      *     .\n               .   .                   __   *    .     * .     *\n    *       *         *   .     .    _|__|_        *    __   .       *\n  .  *  /\\       /\\          *        ('')    *       _|__|_     .\n       /  \\   * /  \\  *          .  <( . )> *  .       ('')   *   *\n  *    /  \\     /  \\   .   *       _(__.__)_  _   ,--<(  . )>  .    .\n      /    \\   /    \\          *   |       |  )),`   (   .  )     *\n   *   `||` ..  `||`   . *.   ... ==========='`   ... '--`-` ... * jb .\n"
+		(at 91 104.5 335)
+		(layer "F.SilkS")
+		(uuid "2ac68586-be96-4f72-bb52-91b0d2b8f838")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "      .\n   __/ \\__\n   \\     /\n   /.'o'.\\\n    .o.'.\n    .'.'o'.\n   o'.o.'.o.\n  .'.o.'.'.o.\n  .o.'.o.'.o.'.\n   [_____]\n    \\___/    ldb\n"
+		(at 132.5 136.5 0)
+		(layer "F.SilkS")
+		(uuid "9a416d34-e4bc-4229-ae4a-7a13d5421412")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.05)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "  .-{dblquote}{dblquote}-.\n /,..___\\\n() {_____}\n(/-@-@-\\)\n  {`-=^=-'}\n  {  `-'  } Max\n   {     }\n    `---'\n"
+		(at 110 97.5 0)
+		(layer "F.SilkS")
+		(uuid "0b5e24cc-714e-40b2-9705-0d1b3610d55f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "     __\n   _|==|_  \n    ('')___/\n>-(`^^')\n  (`^'^'`) ldb\n"
+		(at 166 120 0)
+		(layer "F.SilkS")
+		(uuid "be8f2d5a-026c-43a5-a715-9018d3a8ace2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "     __\n   _|==|_  \n    ('')___/\n>-(`^^')\n  (`^'^'`)\n  `======'  ldb\n"
+		(at 200.5 102 0)
+		(layer "F.SilkS")
+		(uuid "541831b5-1092-4b03-b832-0702c717ef15")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "          *\n         /.\\\n        /..'\\\n        /'.'\\\n       /.''.'\\\n       /.'.'.\\\n{dblquote}'{dblquote}{dblquote}{dblquote}{dblquote}/'.''.'.\\{dblquote}{dblquote}'{dblquote}'{dblquote}\n  jgs ^^^[_]^^^"
+		(at 128.5 84 0)
+		(layer "F.SilkS")
+		(uuid "5b8f57b4-2d72-497f-9539-e54fb1ccc305")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "NFC PCB By Cyrus"
 		(at 144 102 0)
 		(layer "F.SilkS")
@@ -1776,6 +2400,142 @@
 		(hide no)
 		(knockout no)
 		(uuid "34398d3b-5685-41fa-8d58-d6058585705d")
+	)
+	(segment
+		(start 148.625 75)
+		(end 149.125 75.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-K)")
+		(uuid "1867423e-44b4-4692-b15b-1bf55137682c")
+	)
+	(segment
+		(start 146.5 75)
+		(end 148.625 75)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-K)")
+		(uuid "8c205363-42ec-47bd-b193-25327b7a4b52")
+	)
+	(segment
+		(start 148.85 75.775)
+		(end 149.125 75.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-K)")
+		(uuid "dc4545c9-f214-43fe-bfce-e32952cc3347")
+	)
+	(segment
+		(start 144.85 75)
+		(end 144.85 78.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-VSS)")
+		(uuid "3a5e1287-acdd-4aea-8a92-40830f0f70de")
+	)
+	(segment
+		(start 144.95 79)
+		(end 146.95 81)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-VSS)")
+		(uuid "63b5e9e3-0373-4e31-9d30-6c22c235f587")
+	)
+	(segment
+		(start 144.85 78.9)
+		(end 144.95 79)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-VSS)")
+		(uuid "a6f4936e-31a0-4554-88b7-498d21a1f4dd")
+	)
+	(segment
+		(start 146.95 81)
+		(end 149.8 81)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-VSS)")
+		(uuid "d7402439-474c-4171-af6e-85ceb6d68c02")
+	)
+	(segment
+		(start 151.1 79.251471)
+		(end 151.1 80.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "0de01330-1f74-4b69-820a-86a73ee3c92b")
+	)
+	(segment
+		(start 151.486298 80.513702)
+		(end 151.013702 80.513702)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "4a028858-3a6b-4cc7-9b37-79f204b62067")
+	)
+	(segment
+		(start 146.5 79)
+		(end 146.6 78.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "5c35213e-ae9c-4f4f-b3be-51622bc93243")
+	)
+	(segment
+		(start 151.013702 80.513702)
+		(end 151 80.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "60f2e57d-4645-4d9d-9cd9-7785c145444e")
+	)
+	(segment
+		(start 151.1 80.4)
+		(end 151 80.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "6b33244d-0137-4019-bb28-b9b46f653d75")
+	)
+	(segment
+		(start 151.486298 80.513702)
+		(end 151 81)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "77848839-d8b7-4baf-86d6-8e4a04a1f9aa")
+	)
+	(segment
+		(start 146.6 78.9)
+		(end 150.748529 78.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "7be63cff-ce31-4c6e-8f6c-b79e76c995d1")
+	)
+	(segment
+		(start 151 75.5)
+		(end 151.486298 75.986298)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "7c4c1745-31e2-4c55-ae24-87279c2d2be7")
+	)
+	(segment
+		(start 151.486298 75.986298)
+		(end 151.486298 80.513702)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "a694c24a-26cd-4369-b8f0-76aa74a2b2d8")
+	)
+	(segment
+		(start 150.748529 78.9)
+		(end 151.1 79.251471)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "d7008d13-8d49-41e7-8a6a-3ea24a09e9d2")
 	)
 	(segment
 		(start 149.8 80.3)
@@ -1864,142 +2624,6 @@
 		(layer "B.Cu")
 		(net "Net-(U1-LB)")
 		(uuid "6e62a723-e02c-49af-82b1-6a5146308866")
-	)
-	(segment
-		(start 151.1 79.251471)
-		(end 151.1 80.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "0de01330-1f74-4b69-820a-86a73ee3c92b")
-	)
-	(segment
-		(start 151.486298 80.513702)
-		(end 151.013702 80.513702)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "4a028858-3a6b-4cc7-9b37-79f204b62067")
-	)
-	(segment
-		(start 146.5 79)
-		(end 146.6 78.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "5c35213e-ae9c-4f4f-b3be-51622bc93243")
-	)
-	(segment
-		(start 151.013702 80.513702)
-		(end 151 80.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "60f2e57d-4645-4d9d-9cd9-7785c145444e")
-	)
-	(segment
-		(start 151.1 80.4)
-		(end 151 80.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "6b33244d-0137-4019-bb28-b9b46f653d75")
-	)
-	(segment
-		(start 151.486298 80.513702)
-		(end 151 81)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "77848839-d8b7-4baf-86d6-8e4a04a1f9aa")
-	)
-	(segment
-		(start 146.6 78.9)
-		(end 150.748529 78.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "7be63cff-ce31-4c6e-8f6c-b79e76c995d1")
-	)
-	(segment
-		(start 151 75.5)
-		(end 151.486298 75.986298)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "7c4c1745-31e2-4c55-ae24-87279c2d2be7")
-	)
-	(segment
-		(start 151.486298 75.986298)
-		(end 151.486298 80.513702)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "a694c24a-26cd-4369-b8f0-76aa74a2b2d8")
-	)
-	(segment
-		(start 150.748529 78.9)
-		(end 151.1 79.251471)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "d7008d13-8d49-41e7-8a6a-3ea24a09e9d2")
-	)
-	(segment
-		(start 148.625 75)
-		(end 149.125 75.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-K)")
-		(uuid "1867423e-44b4-4692-b15b-1bf55137682c")
-	)
-	(segment
-		(start 146.5 75)
-		(end 148.625 75)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-K)")
-		(uuid "8c205363-42ec-47bd-b193-25327b7a4b52")
-	)
-	(segment
-		(start 148.85 75.775)
-		(end 149.125 75.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(D1-K)")
-		(uuid "dc4545c9-f214-43fe-bfce-e32952cc3347")
-	)
-	(segment
-		(start 144.85 75)
-		(end 144.85 78.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-VSS)")
-		(uuid "3a5e1287-acdd-4aea-8a92-40830f0f70de")
-	)
-	(segment
-		(start 144.95 79)
-		(end 146.95 81)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-VSS)")
-		(uuid "63b5e9e3-0373-4e31-9d30-6c22c235f587")
-	)
-	(segment
-		(start 144.85 78.9)
-		(end 144.95 79)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-VSS)")
-		(uuid "a6f4936e-31a0-4554-88b7-498d21a1f4dd")
-	)
-	(segment
-		(start 146.95 81)
-		(end 149.8 81)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-VSS)")
-		(uuid "d7402439-474c-4171-af6e-85ceb6d68c02")
 	)
 	(embedded_fonts no)
 )
